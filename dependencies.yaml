@@ -1,7 +1,7 @@
 dependencies:
   ../tqtc-qtbase:
-    ref: dd804b079b43e1f0207e0c6809294b8a906b6b71
+    ref: a1c00882d80d4bb099fcb92ef335a95bcfaf5362
     required: true
   ../tqtc-qtserialport:
-    ref: b487ab88caa6f5f8b3a096e7bce5227eed83b0d4
+    ref: cf4e59b1cb46bc81b2a253dc3100fd1a06978a9e
     required: false
