@@ -1,7 +1,7 @@
 dependencies:
   ../qtbase:
-    ref: 786582d578c05efba71df8e73c3662f8b8ffa8c5
+    ref: 40c8663f99359652e961654b4c107af95125c26b
     required: true
   ../qtserialport:
-    ref: 6478052477790c9413fc96d32ed3407a61072801
+    ref: bd669ca47c701c32999293fc793a44c18eee53a1
     required: false
